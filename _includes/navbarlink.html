@@ -13,4 +13,6 @@
   {% capture linkurl %}{{ include.link[1] }}{% endcapture %}
 {% endif %}
 
-<a href="{{ linkurl }}">{{ include.link[0] }}</a>
+{% assign current_path = page.url | remove: ".html" | remove: "/index" | append: "/" | replace: "//", "/" %}
+{% assign nav_path = linkurl | remove: ".html" | append: "/" | replace: "//", "/" %}
+<a href="{{ linkurl }}"{% if current_path == nav_path %} aria-current="page"{% endif %}>{{ include.link[0] }}</a>

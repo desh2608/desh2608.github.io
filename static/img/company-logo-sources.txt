@@ -1,0 +1,20 @@
+Company logos retain their original designs and proportions.
+
+NVIDIA
+Copyright NVIDIA Corporation. Licensed under Apache License 2.0.
+Source: https://commons.wikimedia.org/wiki/File:NVIDIA_logo.svg
+Original source: https://github.com/NVIDIA/bionemo-framework/blob/main/docs/docs/assets/images/logo-white.svg
+License: company-logos-APACHE-2.0.txt
+
+Meta
+Source: https://commons.wikimedia.org/wiki/File:Meta_Platforms_Inc._logo.svg
+Original source: https://about.meta.com/brand/resources/meta/company-brand
+Public domain simple text/logo per Wikimedia Commons.
+
+All trademarks belong to their respective owners.
+
+Johns Hopkins University
+Source: https://logo-index.com/wp-content/uploads/2026/05/johns-hopkins-university.svg
+Brand reference: https://brand.jhu.edu/visual-identity/primary-logo/
+Blue shield and wordmark. Artwork preserved; excess canvas whitespace trimmed.
+Trademark of Johns Hopkins University.

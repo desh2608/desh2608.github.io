@@ -3,6 +3,7 @@ common-css:
 - "/css/bootstrap.min.css"
 - "/css/bootstrap-social.css"
 - "/css/main.css"
+- "/css/portfolio.css"
 common-ext-css:
 - "//maxcdn.bootstrapcdn.com/font-awesome/4.6.0/css/font-awesome.min.css"
 common-googlefonts:
@@ -20,7 +21,8 @@ common-js:
 <!-- Beautiful Jekyll | MIT license | Copyright Dean Attali 2016 -->
 {% include head.html %}
 
-<body>
+<body class="{{ page.page-class }}">
+  <a class="skip-link" href="#main-content">Skip to content</a>
 
   {% include gtm_body.html %}
 
