@@ -11,18 +11,111 @@ title: Publications
 
 <div class="publications-timeline">
 
-<div class="year-section" id="year-2025">
+<div class="year-section" id="year-2026">
   <div class="year-header">
-    <h2 class="year-title">2025</h2>
-    <div class="year-count">4 publications</div>
+    <h2 class="year-title">2026</h2>
+    <div class="year-count">6 publications</div>
   </div>
 
   <div class="publications-list">
 
     <div class="publication-item">
-      <h3 class="paper-title">Can Speech LLMs think while listening?</h3>
+      <h3 class="paper-title">Encoder-Free Multimodal LLMs Learn Implicit Encoders</h3>
       <div class="authors">
-        <span class="author-name">Ian Shih</span>,
+        <span class="author-name">David Harwath</span>,
+        <span class="author-name author-me">Desh Raj</span>,
+        <span class="author-name">Xavier Velez</span>,
+        <span class="author-name">Sandra Arcos-Holzinger</span>,
+        <span class="author-name">Willie Jeng</span>,
+        <span class="author-name">Karen Livescu</span>,
+        <span class="author-name">Leibny Paola Garcia-Perera</span>,
+        <span class="author-name">Sanjeev Khudanpur</span>
+      </div>
+      <div class="venue">arXiv, 2026</div>
+      <div class="paper-links">
+        <a href="https://arxiv.org/abs/2610.24239" class="paper-link arxiv">Paper</a>
+      </div>
+    </div>
+
+    <div class="publication-item">
+      <h3 class="paper-title">ASSET: Adaptive Speech Segmentation via Reinforcement Learning</h3>
+      <div class="authors">
+        <span class="author-name">Cihan Xiao</span>,
+        <span class="author-name">Yuan Tseng</span>,
+        <span class="author-name">Matthew Wiesner</span>,
+        <span class="author-name author-me">Desh Raj</span>,
+        <span class="author-name">Leibny Paola Garcia Perera</span>,
+        <span class="author-name">Sanjeev Khudanpur</span>,
+        <span class="author-name">David Harwath</span>
+      </div>
+      <div class="venue">arXiv, 2026</div>
+      <div class="paper-links">
+        <a href="https://arxiv.org/abs/2610.14309" class="paper-link arxiv">Paper</a>
+      </div>
+    </div>
+
+    <div class="publication-item">
+      <h3 class="paper-title">Preference-ASR: A Preference-Aware Test Set for Benchmarking ASR in the Era of Speech LLMs</h3>
+      <div class="authors">
+        <span class="author-name">Nithin Rao Koluguri</span>,
+        <span class="author-name">Sasha Meister</span>,
+        <span class="author-name">Nikolay Karpov</span>,
+        <span class="author-name">Piotr Zelasko</span>,
+        <span class="author-name author-me">Desh Raj</span>,
+        <span class="author-name">Jagadeesh Balam</span>,
+        <span class="author-name">Boris Ginsburg</span>
+      </div>
+      <div class="venue">Interspeech 2026</div>
+      <div class="paper-links">
+        <a href="https://arxiv.org/abs/2606.29534" class="paper-link arxiv">Paper</a>
+      </div>
+    </div>
+
+    <div class="publication-item">
+      <h3 class="paper-title">Conversational Speech Naturalness Predictor</h3>
+      <div class="authors">
+        <span class="author-name">Anfeng Xu</span>,
+        <span class="author-name">Yashesh Gaur</span>,
+        <span class="author-name">Naoyuki Kanda</span>,
+        <span class="author-name">Zhicheng Ouyang</span>,
+        <span class="author-name">Katerina Zmolikova</span>,
+        <span class="author-name author-me">Desh Raj</span>,
+        <span class="author-name">Simone Merello</span>,
+        <span class="author-name">Anna Sun</span>,
+        <span class="author-name">Ozlem Kalinli</span>
+      </div>
+      <div class="venue">arXiv, 2026</div>
+      <div class="paper-links">
+        <a href="https://arxiv.org/abs/2603.01467" class="paper-link arxiv">Paper</a>
+      </div>
+    </div>
+
+    <div class="publication-item">
+      <h3 class="paper-title">Recent trends in distant conversational speech recognition: A review of CHiME-7 and 8 DASR challenges</h3>
+      <div class="authors">
+        <span class="author-name">Samuele Cornell</span>,
+        <span class="author-name">Christoph Boeddeker</span>,
+        <span class="author-name">Taejin Park</span>,
+        <span class="author-name">He Huang</span>,
+        <span class="author-name author-me">Desh Raj</span>,
+        <span class="author-name">Matthew Wiesner</span>,
+        <span class="author-name">Yoshiki Masuyama</span>,
+        <span class="author-name">Xuankai Chang</span>,
+        <span class="author-name">Zhong-Qiu Wang</span>,
+        <span class="author-name">Stefano Squartini</span>,
+        <span class="author-name">Paola Garcia</span>,
+        <span class="author-name">Shinji Watanabe</span>
+      </div>
+      <div class="venue">Computer Speech &amp; Language, Volume 97, Article 101901, 2026</div>
+      <div class="paper-links">
+        <a href="https://doi.org/10.1016/j.csl.2025.101901" class="paper-link proceedings">Paper</a>
+      </div>
+    </div>
+
+    <div class="publication-item">
+      <h3 class="paper-title">Can Speech LLMs Think while Listening?</h3>
+      <div class="authors">
+        <span class="author-name">Yi-Jen Shih</span>,
         <span class="author-name author-me">Desh Raj</span>,
         <span class="author-name">Chunyang Wu</span>,
         <span class="author-name">Wei Zhou</span>,
@@ -30,14 +123,25 @@ title: Publications
         <span class="author-name">Yashesh Gaur</span>,
         <span class="author-name">Jay Mahadeokar</span>,
         <span class="author-name">Ozlem Kalinli</span>,
-        <span class="author-name">Mike Seltzer</span>
+        <span class="author-name">Michael L. Seltzer</span>
       </div>
-      <!-- <div class="venue">Submitted to ICLR 2026</div> -->
+      <div class="venue">ICLR 2026</div>
       <div class="paper-links">
         <a href="https://arxiv.org/abs/2510.07497" class="paper-link arxiv">Paper</a>
         <a href="/static/ppt/moshi_cot.pdf" class="paper-link slides">Slides</a>
       </div>
     </div>
+
+  </div>
+</div>
+
+<div class="year-section" id="year-2025">
+  <div class="year-header">
+    <h2 class="year-title">2025</h2>
+    <div class="year-count">3 publications</div>
+  </div>
+
+  <div class="publications-list">
 
     <div class="publication-item">
       <h3 class="paper-title">Faster Speech-LLaMA inference with multi-token prediction</h3>
